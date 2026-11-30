@@ -122,10 +122,10 @@ but unused today.
    nothing that changes from day to day, so it doesn't break
    reproducibility; the build details (date, workflow run) are in the
    release's `BUILD-INFO.json`, beside the packages.
-6. **openXC7 stays upstream's to build:** it's built today in cavearr's
-   repo, which is to move to the openXC7 project and, with no date set, into
-   the YosysHQ suite. Logix takes its release like the others and takes no
-   responsibility for the build.
+6. **openXC7 stays upstream's to build:** it's built today in
+   [`openXC7/distribution`](https://github.com/openXC7/distribution) and,
+   with no date set, is to move into the YosysHQ suite. Logix takes its
+   release like the others and takes no responsibility for the build.
 7. **The engine's remote config** (`remote-config/logix-engine/<version>/`
    in the engine's repo, a config file per channel) names the release and
    file of `logix-core` here, and of `logix-catalog`; the engine checks each
@@ -259,11 +259,11 @@ icon. Its source is this repo's `apps/viewer/` (Rust: tao, wry, muda, rfd).
 
 ### openXC7
 
-1. Its pin names an openXC7 build release (cavearr's repo now, the openXC7
-   project later) built against a YosysHQ release. Each openXC7 package's
-   `BUILD-INFO.json` names that release (`yosys-release-tag`), and the build
-   fails unless it's the YosysHQ release pinned here (`scripts/build.py`,
-   `check_yosys_release`).
+1. Its pin names an openXC7 build release
+   ([`openXC7/distribution`](https://github.com/openXC7/distribution)) built
+   against a YosysHQ release. Each openXC7 package's `BUILD-INFO.json` names
+   that release (`yosys-release-tag`), and the build fails unless it's the
+   YosysHQ release pinned here (`scripts/build.py`, `check_yosys_release`).
 2. A new YosysHQ release and its matching openXC7 build move in one pull
    request; once openXC7 is in the YosysHQ suite, its folder goes away.
 
